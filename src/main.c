@@ -2,12 +2,15 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(int argc, char* argv[]) {
-    FILE* entrada = stdin;
+int main(int argc, char *argv[])
+{
+    FILE *entrada = stdin;
 
-    if (argc > 1) {
+    if (argc > 1)
+    {
         entrada = fopen(argv[1], "r");
-        if (!entrada) {
+        if (!entrada)
+        {
             fprintf(stderr, "Error al abrir archivo de entrada: %s\n", argv[1]);
             return 1;
         }
@@ -15,7 +18,8 @@ int main(int argc, char* argv[]) {
 
     int resultado = procesar_flujo_instrucciones(entrada, stdout);
 
-    if (entrada != stdin) {
+    if (entrada != stdin)
+    {
         fclose(entrada);
     }
 
