@@ -22,3 +22,5 @@ reporte_*.json
 core
 core.*
 vgcore.*
+
+*.py[cod]
