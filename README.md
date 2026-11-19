@@ -78,3 +78,7 @@ make diff-canon
 ```
 
 Para más detalles sobre cómo interpretar las salidas de cada herramienta, consultá el [Manual Completo del Estudiante](MANUAL_ESTUDIANTE.md).
+
+## Contacto
+
+Martín René Vilugrón - mrvilugron@unrn.edu.ar - Ingeniería en Computación UNRN Andina
